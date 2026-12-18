@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>PVE Nag Remover 設定</title>
+<style>
+ body{font:14px system-ui;max-width:640px;margin:2em auto;padding:0 1em}
+ textarea{width:100%;height:10em;font:13px monospace}
+ #msg{margin-top:1em;white-space:pre-wrap}
+ .warn{background:#fff4ce;border:1px solid #e0b000;border-radius:6px;padding:.6em .9em;margin:1em 0}
+ .done{background:#e6f4ea;border:1px solid #2e7d32;border-radius:6px;padding:.6em .9em;font-weight:bold}
+ .ng{background:#fdecea;border:1px solid #c62828;border-radius:6px;padding:.6em .9em}
+</style></head><body>
+<h1>対象URL</h1>
+<p>Proxmox VEのURLを1行ずつ指定します。ここに書いたURLでのみ拡張が動作します。</p>
+<textarea id="t" placeholder="pve.lan:8006&#10;https://10.0.0.5:8006&#10;http://pve2.lan:8006/*"></textarea>
+<div class="warn">⚠ 保存して権限を許可したあと、<b>PVEのタブを必ずリロード（F5）してください。</b><br>
+リロードするまでは拡張が動かず、サブスクリプションのダイアログが表示されます。</div>
+<p><button id="save">保存して許可</button></p>
+<div id="msg"></div>
+<script src="patterns.js"></script><script src="options.js"></script>
+</body></html>
